@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SPEK, the Cultural Evolution Group at Charles University in Prague. Meet the team and explore our work on cultural transmission, human evolution, and evolutionary demography.">
+  <title>SPEK | Cultural Evolution Group</title>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script src="publications.js" defer></script>
+  <script src="site.js?v=3" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="marquee" id="spek-marquee" href="#top" aria-label="SPEK home"><span class="marquee-track" aria-hidden="true"><span class="wordmark">SPEK</span><span class="wordmark">SPEK</span></span></a>
+    <div class="container header-inner">
+      <div class="song-player" aria-label="Music player" role="group">
+        <audio id="insomnix" src="assets/insomnix.mp3" controls autoplay loop preload="auto"></audio>
+        <audio id="insomnix-paulstretch" src="assets/insomnix-paulstretch.mp3" loop preload="metadata"></audio>
+        <div class="song-controls" hidden>
+          <button id="song-play" type="button" aria-controls="insomnix" aria-label="Play music"><span aria-hidden="true" class="control-symbol"></span></button>
+          <div class="song-modes" role="group" aria-label="Playback mode">
+            <button type="button" data-song-mode="original" aria-pressed="true">Original</button>
+            <button type="button" data-song-mode="smurf" aria-pressed="false">Smurf it</button>
+            <button type="button" data-song-mode="ent" aria-pressed="false">Ent it</button>
+            <button type="button" data-song-mode="paulstretch" aria-pressed="false">Paulstretch</button>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#people">People</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+        <button id="marquee-play" type="button" aria-controls="spek-marquee" aria-label="Pause moving SPEK title" hidden><span aria-hidden="true" class="control-symbol"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="container intro-grid">
+        <div class="intro-copy">
+          <p class="affiliation">Charles University · Prague</p>
+          <h1 id="page-title">Cultural <span>Evolution</span> Group</h1>
+          <p class="lead">We study how culture evolves and how it shapes human evolution.</p>
+          <a class="primary-link" href="#research">Research</a>
+        </div>
+        <figure class="group-photo photo-frame">
+          <img src="assets/spek-group.webp" width="1440" height="810" alt="SPEK group photo in a window, with two members added as illustrated cutouts." fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="wordplay" aria-labelledby="wordplay-title">
+      <div class="container wordplay-grid">
+        <div class="wordplay-intro">
+          <h2 id="wordplay-title">Why SPEK?</h2>
+          <p class="wordplay-note">SPEK is short for <span lang="cs">Skupina Pro Evoluci Kultury</span>. Put a caron on the S and you get <span class="pink-text" lang="cs">ŠPEK</span>, a Czech word for something rather like bacon.</p>
+        </div>
+        <figure class="wordplay-figure photo-frame">
+          <div class="clip">
+            <video id="spek-clip" width="900" height="600" muted loop playsinline preload="none" poster="assets/spek-poster.webp?v=3" aria-label="Smoked špek alternates between a warm image with yellow ŠPEK lettering and a cool image with blue SPEK lettering.">
+              <source src="assets/spek.webm?v=4" type="video/webm">
+            </video>
+            <button class="clip-control" type="button" aria-controls="spek-clip" aria-label="Play animation" hidden>
+              <span aria-hidden="true" class="control-symbol"></span>
+            </button>
+          </div>
+        </figure>
+        <div class="statement-copy">
+          <p>We focus on the <strong>evolution of culture in the context of human evolution</strong>, and on <strong>human evolution in the context of cultural evolution</strong>, since one is hardly imaginable without the other. Currently, we are primarily engaged in parameterizing cultural transmission. We try to capture <strong>how information from multiple cultural sources is integrated</strong> and attempt to unify particulate (e.g., <span class="pink-text">memetics</span>) and non-particulate (<span class="pink-text">cultural expression as a position or distribution in an n-dimensional space</span>) approaches to cultural variants.</p>
+        </div>
+        <div class="statement-copy">
+          <p>We occasionally work on other projects in theoretical or evolutionary biology where the mathematical formalization of living systems, computer simulations, or Bayesian statistics come into play.</p>
+          <p><strong>SPEK</strong> practices a post-disciplinary, problem-oriented approach. We tailor methods to fit research questions without regard to the boundaries of disciplines and discourses.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research by topic</h2>
+      <div id="research-overview">
+        <div class="research-grid" id="research-topics">
+          <article>
+            <h3>Social transmission</h3>
+            <p>People learn from many sources at once and throughout their lives. We study how they combine those inputs, how cultural traits change as they are passed on, and how to unify discrete and continuous models of cultural variation.</p>
+            <button class="bio-toggle topic-toggle" type="button" aria-controls="topic-social" aria-expanded="false" hidden>More<span class="sr-only"> about social transmission</span></button>
+          </article>
+          <article>
+            <h3>Inclusive fitness and family institutions</h3>
+            <p>We use inclusive-fitness models to study sibling competition, inheritance rules, and the division of resources within families.</p>
+            <button class="bio-toggle topic-toggle" type="button" aria-controls="topic-family" aria-expanded="false" hidden>More<span class="sr-only"> about inclusive fitness and family institutions</span></button>
+          </article>
+          <article>
+            <h3>Evolutionary demography</h3>
+            <p>Drawing on historical records, we study how grandparents, stepparents, and changes in family size shaped child survival in past populations.</p>
+            <button class="bio-toggle topic-toggle" type="button" aria-controls="topic-demography" aria-expanded="false" hidden>More<span class="sr-only"> about evolutionary demography</span></button>
+          </article>
+        </div>
+        <details class="more-topics">
+          <summary>More topics</summary>
+          <div class="research-grid">
+            <article>
+              <h3>Perception, attractiveness and mate choice</h3>
+              <p>We study how social experience and cultural context shape what people find attractive and whom they choose as mates.</p>
+              <button class="bio-toggle topic-toggle" type="button" aria-controls="topic-perception" aria-expanded="false" hidden>More<span class="sr-only"> about perception, attractiveness and mate choice</span></button>
+            </article>
+            <article>
+              <h3>Mimicry and biosemiotics</h3>
+              <p>We study how organisms’ perceptions of resemblance can shape the evolution of similarities and differences between species.</p>
+              <button class="bio-toggle topic-toggle" type="button" aria-controls="topic-mimicry" aria-expanded="false" hidden>More<span class="sr-only"> about mimicry and biosemiotics</span></button>
+            </article>
+            <article>
+              <h3>Human behaviour and cooperation</h3>
+              <p>Working with other groups, we use models and experiments to study human practices, from the evolution of food taboos to the role of hormones in generosity.</p>
+              <button class="bio-toggle topic-toggle" type="button" aria-controls="topic-behavior" aria-expanded="false" hidden>More<span class="sr-only"> about human behaviour and cooperation</span></button>
+            </article>
+          </div>
+        </details>
+      </div>
+      <article class="topic-detail" id="topic-social" hidden>
+        <button class="bio-toggle topic-back" type="button">Back to research topics</button>
+        <h3 tabindex="-1">Social transmission</h3>
+        <p>Social transmission of information plays a central role in human ecology. Our capacity for learning and imitation allows culture to accumulate across generations, helping drive changes to the environment on a planetary scale.</p>
+        <p>Mathematical models of how alleles contribute to an individual’s traits go back to the early twentieth century. In a simple additive model with constant offspring variance, the distribution of a trait among offspring depends on the parents’ average, regardless of how far apart their values are. Take IQ as a hypothetical example. Parents with scores of 95 and 105 would be expected to have the same distribution of children’s scores as parents with scores of 80 and 120. The parental average is 100 in both cases. How social or cultural inheritance works remains an active area of research. <strong>We have many “cultural parents” and keep learning from them throughout our lives</strong>. And here, <strong>variance matters</strong>.</p>
+        <p>People may weigh advice differently depending on whether their sources agree. In continuous models, we can also ask how much agreement there is. We develop quantitative models of how people combine diverse inputs into a single distribution and how they modify the outcome.</p>
+        <p>We also explore <strong>how to connect models that treat cultural variants as discrete units with models that represent traits as continuous values or distributions</strong>. These different descriptions help us study how cultural variants spread, change, and form distinct groups.</p>
+        <video class="research-video" id="social-transmission-video" width="1920" height="1080" controls playsinline preload="none" poster="assets/social-transmission-poster.webp" aria-label="Social transmission presentation">
+          <source src="assets/social-transmission.mp4" type="video/mp4">
+          <a href="assets/social-transmission.mp4">Download the social transmission video</a>
+        </video>
+        <h4>Papers</h4>
+        <div data-topic-publications="social"></div>
+      </article>
+      <article class="topic-detail" id="topic-family" hidden>
+        <button class="bio-toggle topic-back" type="button">Back to research topics</button>
+        <h3 tabindex="-1">Inclusive fitness and family institutions</h3>
+        <p>In <cite>Crusaders, monks and family fortunes</cite>, we use two inclusive-fitness models to examine whose interests are served when a family divides its resources among siblings. The models distinguish between resources that siblings compete for, such as inherited wealth, and resources they can obtain independently.</p>
+        <p>We ask when the interests of parents and siblings align over an equal split, and when concentrating an inheritance in the hands of the eldest could benefit one relative at another’s expense. The models offer a way to explore the possible evolution of institutions such as primogeniture. We are extending these models to ask whether <strong>a single computational framework can help explain social roles in which people may have few or no children of their own and contribute to the reproductive success of relatives</strong>. Cases of interest include celibate monks, Samoan fa’afafine and Zapotec muxes in Mexico. We are also asking how far the framework might apply in other LGBTQ+ contexts.</p>
+        <h4>Papers</h4>
+        <div data-topic-publications="family"></div>
+      </article>
+      <article class="topic-detail" id="topic-demography" hidden>
+        <button class="bio-toggle topic-back" type="button">Back to research topics</button>
+        <h3 tabindex="-1">Evolutionary demography</h3>
+        <p>We have worked with historical demographers to study how family structure and social circumstances shaped child survival in Bohemia. Using parish registers and family histories, we have asked <strong>whether the presence of grandmothers mattered across households with different levels of access to resources</strong>, and how children fared after a parent died or a stepparent joined the household.</p>
+        <p>We also study how <strong>child survival changed during the demographic transition</strong>, including the roles of smaller families and wider access to medical care.</p>
+        <h4>Papers</h4>
+        <div data-topic-publications="demography"></div>
+      </article>
+      <article class="topic-detail" id="topic-perception" hidden>
+        <button class="bio-toggle topic-back" type="button">Back to research topics</button>
+        <h3 tabindex="-1">Perception, attractiveness and mate choice</h3>
+        <p>We ask how people’s experiences relate to what they find attractive. Using data from Senegal, we examined whether women’s exposure to violence was associated with a preference for more masculine-looking male faces. Together, these studies connect research on face perception with questions about how mate preferences vary across individuals and social settings.</p>
+        <p>We are now developing the <strong>Metatournament framework</strong> to explore how people’s talents shape the activities they pursue and how those choices, in turn, shape competition within each sex. According to the theory, a human mating display can be understood as “<strong>find a game you excel at, then convince others to play it</strong>.”</p>
+        <p>One possibility is that a stronger preference for masculine faces could, in turn, contribute to higher levels of violence, for example by altering selection pressures or weakening social sanctions against violence. If so, a feedback loop could move societies towards more aggressive or more conciliatory forms of display. This may be one of several ways mate preferences and social behaviour shape each other.</p>
+        <h4>Papers</h4>
+        <div data-topic-publications="perception"></div>
+      </article>
+      <article class="topic-detail" id="topic-mimicry" hidden>
+        <button class="bio-toggle topic-back" type="button">Back to research topics</button>
+        <h3 tabindex="-1">Mimicry and biosemiotics</h3>
+        <p>Mimicry depends on how an observer interprets a resemblance. In our work on predator–prey systems, we use a mathematical model to ask how predators group similar-looking prey and how those categories can shape the evolution of prey appearance.</p>
+        <p>More generally, we study <strong>systems in which the frequency of a phenomenon shapes how organisms perceive it, and those perceptions in turn affect how often it occurs</strong>. Models of this feedback may help explain the evolution of languages and other communication systems.</p>
+        <p>Our work on symptomatic mimicry asks whether the overlap between COVID-19 symptoms and those of the common cold can be understood through mimicry. These studies use different examples to ask when a resemblance matters to the observer.</p>
+        <h4>Papers</h4>
+        <div data-topic-publications="mimicry"></div>
+      </article>
+      <article class="topic-detail" id="topic-behavior" hidden>
+        <button class="bio-toggle topic-back" type="button">Back to research topics</button>
+        <h3 tabindex="-1">Human behaviour and cooperation</h3>
+        <p>Sometimes we end up modelling other examples of human behaviour.</p>
+        <p>We modelled why cannibalism can emerge under severe food scarcity and why it rarely persists. In the model, the <strong>expected costs of infection rise exponentially as the chain of people eating others who have themselves practised cannibalism grows longer</strong>. Those costs can quickly outweigh the nutritional gains and help explain why societies may develop taboos against the practice.</p>
+        <p>The risk of infection can also depend on how closely related consumers are to what they eat. Might differences in infection risk help explain why people often eat vegetables raw and sometimes eat raw fish, as in sushi, while raw mammal meat is less common? In other animals, cannibalism often involves newborns or juveniles, which have had fewer opportunities to consume others of their own species. Sexual cannibalism, such as when females consume males after mating, can also limit the length of these chains.</p>
+        <p>In another study, we investigated how testosterone and cortisol levels were related to how much money participants chose to give another person in the dictator game. <strong>Men with higher testosterone tended to give more</strong>. Among women, higher levels of either hormone were associated with smaller offers. One interpretation is that <strong>generosity can help men signal social status</strong>.</p>
+        <h4>Papers</h4>
+        <div data-topic-publications="behavior"></div>
+      </article>
+    </section>
+
+    <section class="people-section" id="people" aria-labelledby="people-title">
+      <div class="section container">
+        <h2 id="people-title">People</h2>
+        <section class="people-group" aria-labelledby="petrs-title">
+          <h3 id="petrs-title"><strong>P</strong>etrs</h3>
+          <div class="people-grid">
+          <article class="person">
+            <button class="portrait-button portrait-turecek" type="button" data-portrait="Petr Tureček" aria-label="Enlarge Petr Tureček’s portrait"><img src="assets/people/petr-turecek.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Petr Tureček</h4>
+              <p class="role">Principal investigator</p>
+              <p class="bio-short">Models how differences between genetic and social transmission shape adaptation and divergence.</p>
+              <div class="bio-full" id="bio-petr-turecek" hidden>
+                <p>Petr Tureček studied theoretical and evolutionary biology at the Faculty of Science, Charles University. His research focuses on cultural evolution. He uses mathematical models to investigate how differences between genetic and social transmission affect adaptation and divergence in biology and culture.</p>
+                <p>He is affiliated with the Center for Theoretical Study, a transdisciplinary institute jointly run by Charles University and the Czech Academy of Sciences. He is an assistant professor in the Department of Philosophy and History of Science, where he teaches cultural evolution and Bayesian statistics.</p>
+                <p>His other interests include the evolution of mimicry, sexual selection, and how grandparents affect the birth and survival of grandchildren. He enjoys opening up new and bizarre areas of study. He wrote the children’s book <cite>Hair Come Back</cite> and the poetry collection <cite>Birds and Asses Merrily Flew</cite>. More books are in the pipeline.</p>
+              </div>
+              <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-petr-turecek" hidden><span>More</span><span class="sr-only"> about Petr Tureček</span></button>
+            </div>
+          </article>
+          <article class="person">
+            <div class="initials" aria-hidden="true">PK</div>
+            <div>
+              <h4>Peter Kutsos</h4>
+              <p class="role">PhD student</p>
+              <p>Studies cultural transmission, the evolution of artifacts, and how people innovate and emulate one another.</p>
+            </div>
+          </article>
+          <article class="person">
+            <button class="portrait-button" type="button" data-portrait="Petr Chlup" aria-label="Enlarge Petr Chlup’s portrait"><img src="assets/people/petr-chlup.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Petr Chlup</h4>
+              <p class="role">PhD student</p>
+              <p class="bio-short">Studies material culture and uses machine learning to investigate patterns in cultural transmission.</p>
+              <div class="bio-full" id="bio-petr-chlup" hidden>
+                <p>Petr Chlup studied law at the Faculty of Law and biology and ecology at the Faculty of Science, both at Charles University. His legal research focuses on how European Union law protects invertebrates, especially pollinators.</p>
+                <p>He has worked on pollination ecology and conducted field research in Norway, the Czech Republic, Tanzania, Cameroon, and the Central African Republic. He develops automated workflows for ecological research and built an AI-based object detection pipeline to analyze pollinator behaviour in video recordings.</p>
+                <p>In cultural evolution, he has studied the evolution of material culture and is interested in using machine learning to investigate patterns of cultural transmission.</p>
+              </div>
+              <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-petr-chlup" hidden><span>More</span><span class="sr-only"> about Petr Chlup</span></button>
+            </div>
+          </article>
+          <article class="person">
+            <button class="portrait-button" type="button" data-portrait="Petr Varga" aria-label="Enlarge Petr Varga’s portrait"><img src="assets/people/petr-varga.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Petr Varga</h4>
+              <p class="role">MSc student</p>
+              <p class="bio-short">Studies creativity enhancement and the evolution of bimodally distributed traits.</p>
+              <div class="bio-full" id="bio-petr-varga" hidden>
+                <p>Petr Varga earned a BSc in Biology from the Faculty of Science and a BSc in Psychology from the Faculty of Arts, both at Charles University. He is now pursuing master’s degrees in theoretical and evolutionary biology and in psychology.</p>
+                <p>His main research interests include creativity enhancement and the evolution of bimodally distributed traits. He enjoys working with large datasets and spending far too much time on music projects unlikely to gain wide recognition (skill issue).</p>
+              </div>
+              <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-petr-varga" hidden><span>More</span><span class="sr-only"> about Petr Varga</span></button>
+            </div>
+          </article>
+          </div>
+        </section>
+
+        <section class="people-group people-group-pink" aria-labelledby="pavlina-title">
+          <h3 id="pavlina-title">Pavlína, Pavlíková, Pavol</h3>
+          <div class="people-grid">
+          <article class="person">
+            <button class="portrait-button" type="button" data-portrait="Pavlína Hillerová" aria-label="Enlarge Pavlína Hillerová’s portrait"><img src="assets/people/pavlina-hillerova.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Pavlína Hillerová</h4>
+              <p class="role">PhD student</p>
+              <p>Studies how to measure and model cultural transmission, including how cultural traits evolve within subcultures.</p>
+            </div>
+          </article>
+          <article class="person">
+            <button class="portrait-button" type="button" data-portrait="Barbora Pavlíková" aria-label="Enlarge Barbora Pavlíková’s portrait"><img src="assets/people/barbora-pavlikova.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Barbora Pavlíková</h4>
+              <p class="role">MSc student</p>
+              <p class="bio-short">Studies the relationship between pattern recognition and how people perceive modern atonal music.</p>
+              <div class="bio-full" id="bio-barbora-pavlikova" hidden>
+                <p>Barbora Pavlíková studied biology at the Faculty of Science, University of South Bohemia, and music and recorder at the České Budějovice Conservatory. She remains interested in theoretical biology and early music and continues to study biology and musicology at the Faculty of Science and the Faculty of Arts, Charles University.</p>
+                <p>Her work explores the relationship between pattern recognition and the perception of modern atonal music.</p>
+              </div>
+              <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-barbora-pavlikova" hidden><span>More</span><span class="sr-only"> about Barbora Pavlíková</span></button>
+            </div>
+          </article>
+          <article class="person">
+            <button class="portrait-button" type="button" data-portrait="Pavol Kukla" aria-label="Enlarge Pavol Kukla’s portrait"><img src="assets/people/pavol-kukla.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Pavol Kukla</h4>
+              <p class="role">PhD student</p>
+              <p class="bio-short">Studies the biocultural evolution of alcohol consumption. He is also a qualified brewer.</p>
+              <div class="bio-full" id="bio-pavol-kukla" hidden>
+                <p>Pavol Kukla earned a BSc in Biology and an MSc in Evolutionary Biology at the Faculty of Science, Charles University, where he is now pursuing a PhD in theoretical and evolutionary biology.</p>
+                <p>His earlier research focused on human sex ratio variation in the context of the Trivers–Willard hypothesis and the coevolution of sex ratio dynamics and societal values. He now studies the biocultural evolution of alcohol consumption. He is also a qualified brewer and has worked in a craft brewery.</p>
+              </div>
+              <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-pavol-kukla" hidden><span>More</span><span class="sr-only"> about Pavol Kukla</span></button>
+            </div>
+          </article>
+          </div>
+          <p class="people-group-note">(By the way, the Czech president’s name is <strong>Petr Pavel</strong>. Check out <a href="https://www.cts.cuni.cz/en/science-at-the-castle.html">Science at the Castle</a>, the Prague Castle lecture series that Tureček co-organizes.)</p>
+        </section>
+
+        <section class="people-group people-group-blue" aria-labelledby="misc-title">
+          <h3 id="misc-title">Misc.</h3>
+          <div class="people-grid">
+          <article class="person">
+            <button class="portrait-button" type="button" data-portrait="Jiří Nedomlel" aria-label="Enlarge Jiří Nedomlel’s portrait"><img src="assets/people/jiri-nedomlel.webp" width="160" height="160" alt="" loading="lazy"></button>
+            <div>
+              <h4>Jiří Nedomlel</h4>
+              <p class="role">PhD student</p>
+              <p class="bio-short">Studies the thermodynamic and informational foundations of adaptation, resilience, and diversity.</p>
+              <div class="bio-full" id="bio-jiri-nedomlel" hidden>
+                <p>Jiří Nedomlel studies theoretical and evolutionary biology at the Faculty of Science, Charles University. His research focuses on the thermodynamic and informational foundations of adaptation, resilience, and diversity in living and socio-ecological systems. He combines statistical physics, information theory, and theoretical ecology to study how complex systems maintain organization and generate novelty under disturbance.</p>
+                <p>Alongside his academic work, Jiří works in artificial intelligence and data science. He previously led teams in the life sciences, including applied research on predicting drug efficacy. His broader interests include cultural evolution, complex systems, and computational models of intelligence and adaptation.</p>
+              </div>
+              <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-jiri-nedomlel" hidden><span>More</span><span class="sr-only"> about Jiří Nedomlel</span></button>
+            </div>
+          </article>
+          <article class="person">
+            <div class="initials" aria-hidden="true">SD</div>
+            <div><h4>Stela Demová</h4><p class="role">MSc student</p></div>
+          </article>
+          <article class="person">
+            <div class="initials" aria-hidden="true">JŠ</div>
+            <div><h4>Jan Šlemr</h4><p class="role">MSc student</p></div>
+          </article>
+          </div>
+        </section>
+
+        <section class="people-group former-members" id="former-members" aria-labelledby="alumni-title">
+          <h3 id="alumni-title">Former members</h3>
+          <article class="alumnus">
+            <h4>Matěj Jirout</h4>
+            <p class="role">MSc, 2026 · PhD student at the <a href="https://lisandromilocco.github.io/">Milocco lab</a></p>
+            <p class="bio-short">Models heredity and cultural transmission through distribution functions and works on the interpretation of mathematical models in biology.</p>
+            <div class="bio-full" id="bio-matej-jirout" hidden>
+              <p>Matěj Jirout studied theoretical and evolutionary biology at the Faculty of Science and mathematical modelling at the Faculty of Mathematics and Physics, both at Charles University. He completed his MSc in 2026.</p>
+              <p>His research focuses on modelling heredity and cultural transmission through distribution functions. He is interested in the accurate interpretation of mathematical models in biology, particularly when transforming quantitative genetic data for statistical analysis.</p>
+            </div>
+            <button class="bio-toggle" type="button" aria-expanded="false" aria-controls="bio-matej-jirout" hidden><span>More</span><span class="sr-only"> about Matěj Jirout</span></button>
+          </article>
+        </section>
+      </div>
+    </section>
+
+    <section class="section container" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected publications</h2>
+      <div id="selected-publications"></div>
+      <details class="publications-toggle">
+        <summary>All publications</summary>
+        <label class="order-label">Order by <select id="publication-order"><option value="year">Year</option><option value="love">Love</option></select></label>
+        <div id="all-publications"></div>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="portrait-dialog" class="portrait-dialog" aria-labelledby="portrait-name">
+    <form method="dialog"><button type="submit" aria-label="Close portrait"></button></form>
+    <div id="portrait-large"></div>
+    <h2 class="sr-only" id="portrait-name"></h2>
+  </dialog>
+
+  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+    <div class="container footer-grid">
+      <div>
+        <h2 id="contact-title">Contact</h2>
+        <p>Petr Tureček · <a href="mailto:petr.turecek@natur.cuni.cz">petr.turecek@natur.cuni.cz</a></p>
+      </div>
+      <div>
+        <p>Department of Philosophy and History of Science<br>Faculty of Science, Charles University</p>
+        <p><a href="https://natur.cuni.cz/en/biology/departments-and-work-places/department-of-philosophy-and-history-of-science/research/SPEK">SPEK on the faculty website</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

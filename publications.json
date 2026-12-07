@@ -15,7 +15,23 @@
     "spek": true,
     "featured": true,
     "loveRank": 1,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "label": "Open-access article",
+        "url": "https://www.sciencedirect.com/science/article/pii/S109051382600173X"
+      },
+      {
+        "kind": "supplement",
+        "label": "Supplement (Word)",
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S109051382600173X-mmc1.docx"
+      },
+      {
+        "kind": "supplement",
+        "label": "Data and code",
+        "url": "https://osf.io/s785c/"
+      }
+    ]
   },
   {
     "id": "10.1007/978-3-032-16124-6_11",
@@ -51,7 +67,12 @@
     "spek": true,
     "featured": false,
     "loveRank": 3,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "url": "https://web.natur.cuni.cz/flegr/pdf/generalManip.pdf"
+      }
+    ]
   },
   {
     "id": "10.31235/osf.io/rh3n5_v3",
@@ -69,7 +90,12 @@
     "spek": true,
     "featured": false,
     "loveRank": 0,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "url": "assets/papers/social-transmission-preprint.pdf"
+      }
+    ]
   },
   {
     "id": "10.1080/1081602x.2025.2573382",
@@ -111,7 +137,22 @@
     "spek": true,
     "featured": true,
     "loveRank": 1,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342821/pdf/pnas.202605120.pdf"
+      },
+      {
+        "kind": "paper",
+        "label": "Preprint",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.02.10.705014v1"
+      },
+      {
+        "kind": "supplement",
+        "label": "Supplement",
+        "url": "https://www.pnas.org/lookup/suppl/doi:10.1073/pnas.2605120123/-/DCSupplemental"
+      }
+    ]
   },
   {
     "id": "10.1098/rspb.2024.2756",
@@ -132,7 +173,12 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11880841/pdf/rspb.2024.2756.pdf"
+        "url": "https://web.natur.cuni.cz/flegr/pdf/crusaders.pdf"
+      },
+      {
+        "kind": "supplement",
+        "label": "Supplement",
+        "url": "https://ndownloader.figshare.com/files/52499959"
       }
     ]
   },
@@ -156,6 +202,11 @@
       {
         "kind": "paper",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11896705/pdf/rspb.2024.3105.pdf"
+      },
+      {
+        "kind": "supplement",
+        "label": "Supplement",
+        "url": "https://ndownloader.figshare.com/files/52825277"
       }
     ]
   },
@@ -243,6 +294,10 @@
     "loveRank": 4,
     "files": [
       {
+        "kind": "paper",
+        "url": "assets/papers/influence-of-parental-death.pdf"
+      },
+      {
         "kind": "supplement",
         "label": "Supplement",
         "url": "https://api.figshare.com/v2/file/download/31499974"
@@ -288,7 +343,13 @@
     "spek": true,
     "featured": false,
     "loveRank": 3,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "label": "Full text",
+        "url": "https://www.researchgate.net/publication/353442153_One_but_not_two_grandmothers_increased_child_survival_in_poorer_families_in_west_Bohemian_population_1708-1834"
+      }
+    ]
   },
   {
     "id": "10.1098/rsfs.2020.0052",
@@ -306,7 +367,18 @@
     "spek": true,
     "featured": false,
     "loveRank": 1,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "label": "Full text",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086919/"
+      },
+      {
+        "kind": "supplement",
+        "label": "Supplementary animations",
+        "url": "https://doi.org/10.6084/m9.figshare.c.5354183"
+      }
+    ]
   },
   {
     "id": "10.1093/biolinnean/blz041",
@@ -324,7 +396,12 @@
     "spek": true,
     "featured": false,
     "loveRank": 0,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "url": "https://library.utia.cas.cz/separaty/2019/SI/slavik-0507611.pdf"
+      }
+    ]
   },
   {
     "id": "10.1007/s12304-017-9284-9",
@@ -342,6 +419,12 @@
     "spek": true,
     "featured": false,
     "loveRank": 2,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "label": "Full text",
+        "url": "https://www.researchgate.net/publication/312510107_Cultural_and_Biological_Evolution_What_is_the_Difference"
+      }
+    ]
   }
 ]

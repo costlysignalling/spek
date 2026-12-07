@@ -24,11 +24,6 @@
         "kind": "supplement",
         "url": "assets/papers/shape-of-cultural-transmission-supplement.pdf",
         "label": "Supplement"
-      },
-      {
-        "kind": "supplement",
-        "label": "Data and code",
-        "url": "https://osf.io/s785c/"
       }
     ]
   },

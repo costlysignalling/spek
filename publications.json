@@ -18,13 +18,12 @@
     "files": [
       {
         "kind": "paper",
-        "label": "Open-access article",
-        "url": "https://www.sciencedirect.com/science/article/pii/S109051382600173X"
+        "url": "assets/papers/shape-of-cultural-transmission.pdf"
       },
       {
         "kind": "supplement",
-        "label": "Supplement (Word)",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S109051382600173X-mmc1.docx"
+        "url": "assets/papers/shape-of-cultural-transmission-supplement.pdf",
+        "label": "Supplement"
       },
       {
         "kind": "supplement",
@@ -49,7 +48,12 @@
     "spek": true,
     "featured": true,
     "loveRank": 2,
-    "files": []
+    "files": [
+      {
+        "kind": "paper",
+        "url": "assets/papers/cultural-attraction.pdf"
+      }
+    ]
   },
   {
     "id": "10.1007/978-3-031-08956-5_521-1",
@@ -70,7 +74,7 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://web.natur.cuni.cz/flegr/pdf/generalManip.pdf"
+        "url": "assets/papers/general-manipulation-theory.pdf"
       }
     ]
   },
@@ -115,9 +119,13 @@
     "loveRank": 5,
     "files": [
       {
+        "kind": "paper",
+        "url": "assets/papers/stress-and-survival.pdf"
+      },
+      {
         "kind": "supplement",
-        "label": "Publisher supplement",
-        "url": "https://www.tandfonline.com/doi/suppl/10.1080/1081602X.2025.2573382"
+        "url": "assets/papers/stress-and-survival-supplement.pdf",
+        "label": "Supplement"
       }
     ]
   },
@@ -140,17 +148,17 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342821/pdf/pnas.202605120.pdf"
+        "url": "assets/papers/cannibalistic-trade-off.pdf"
+      },
+      {
+        "kind": "supplement",
+        "url": "assets/papers/cannibalistic-trade-off-supplement.pdf",
+        "label": "Supplement"
       },
       {
         "kind": "paper",
         "label": "Preprint",
         "url": "https://www.biorxiv.org/content/10.64898/2026.02.10.705014v1"
-      },
-      {
-        "kind": "supplement",
-        "label": "Supplement",
-        "url": "https://www.pnas.org/lookup/suppl/doi:10.1073/pnas.2605120123/-/DCSupplemental"
       }
     ]
   },
@@ -173,12 +181,12 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://web.natur.cuni.cz/flegr/pdf/crusaders.pdf"
+        "url": "assets/papers/crusaders-monks-and-family-fortunes.pdf"
       },
       {
         "kind": "supplement",
-        "label": "Supplement",
-        "url": "https://ndownloader.figshare.com/files/52499959"
+        "url": "assets/papers/crusaders-monks-and-family-fortunes-supplement.pdf",
+        "label": "Supplement"
       }
     ]
   },
@@ -201,12 +209,12 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11896705/pdf/rspb.2024.3105.pdf"
+        "url": "assets/papers/violence-exposure-and-face-preferences.pdf"
       },
       {
         "kind": "supplement",
-        "label": "Supplement",
-        "url": "https://ndownloader.figshare.com/files/52825277"
+        "url": "assets/papers/violence-exposure-and-face-preferences-supplement.pdf",
+        "label": "Supplement"
       }
     ]
   },
@@ -229,7 +237,12 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://web.natur.cuni.cz/flegr/pdf/altruismSteroids.pdf"
+        "url": "assets/papers/generosity-as-a-status-signal.pdf"
+      },
+      {
+        "kind": "supplement",
+        "url": "assets/papers/generosity-as-a-status-signal-supplement.pdf",
+        "label": "Supplement"
       }
     ]
   },
@@ -252,22 +265,22 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/926897A87E16C59B20FEF434BB15E807/S2513843X23000191a.pdf/div-class-title-how-subcultures-emerge-div.pdf"
+        "url": "assets/papers/how-subcultures-emerge.pdf"
       },
       {
         "kind": "supplement",
-        "label": "Supplement",
-        "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S2513843X23000191/resource/name/S2513843X23000191sup001.docx"
+        "url": "assets/papers/how-subcultures-emerge-supplement.pdf",
+        "label": "Supplement"
       },
       {
         "kind": "supplement",
-        "label": "Animation 1",
-        "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S2513843X23000191/resource/name/S2513843X23000191sup002.pdf"
+        "url": "assets/papers/how-subcultures-emerge-animation-1.pdf",
+        "label": "Animation 1"
       },
       {
         "kind": "supplement",
-        "label": "Animation 2",
-        "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S2513843X23000191/resource/name/S2513843X23000191sup003.pdf"
+        "url": "assets/papers/how-subcultures-emerge-animation-2.pdf",
+        "label": "Animation 2"
       },
       {
         "kind": "supplement",
@@ -299,8 +312,8 @@
       },
       {
         "kind": "supplement",
-        "label": "Supplement",
-        "url": "https://api.figshare.com/v2/file/download/31499974"
+        "url": "assets/papers/influence-of-parental-death-supplement.pdf",
+        "label": "Supplement"
       }
     ]
   },
@@ -323,7 +336,7 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://link.springer.com/content/pdf/10.1007/s12304-021-09472-6.pdf"
+        "url": "assets/papers/symptomic-mimicry.pdf"
       }
     ]
   },
@@ -346,8 +359,12 @@
     "files": [
       {
         "kind": "paper",
-        "label": "Full text",
-        "url": "https://www.researchgate.net/publication/353442153_One_but_not_two_grandmothers_increased_child_survival_in_poorer_families_in_west_Bohemian_population_1708-1834"
+        "url": "assets/papers/one-but-not-two-grandmothers.pdf"
+      },
+      {
+        "kind": "supplement",
+        "label": "Publisher supplement",
+        "url": "https://academic.oup.com/beheco/article-abstract/32/6/1138/6327510#supplementary-data"
       }
     ]
   },
@@ -370,8 +387,7 @@
     "files": [
       {
         "kind": "paper",
-        "label": "Full text",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086919/"
+        "url": "assets/papers/perception-driven-dynamics-of-mimicry.pdf"
       },
       {
         "kind": "supplement",
@@ -399,7 +415,12 @@
     "files": [
       {
         "kind": "paper",
-        "url": "https://library.utia.cas.cz/separaty/2019/SI/slavik-0507611.pdf"
+        "url": "assets/papers/non-particulate-inheritance.pdf"
+      },
+      {
+        "kind": "supplement",
+        "url": "assets/papers/non-particulate-inheritance-supplement.pdf",
+        "label": "Supplement"
       }
     ]
   },
@@ -422,8 +443,7 @@
     "files": [
       {
         "kind": "paper",
-        "label": "Full text",
-        "url": "https://www.researchgate.net/publication/312510107_Cultural_and_Biological_Evolution_What_is_the_Difference"
+        "url": "assets/papers/cultural-and-biological-evolution.pdf"
       }
     ]
   }

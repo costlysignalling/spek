@@ -94,7 +94,7 @@ for (const toggle of document.querySelectorAll('.bio-toggle[aria-controls^="bio-
   toggle.hidden = false;
   toggle.addEventListener('click', () => {
     const wasExpanded = toggle.getAttribute('aria-expanded') === 'true';
-    shortBio.hidden = !wasExpanded;
+    if (shortBio) shortBio.hidden = !wasExpanded;
     fullBio.hidden = wasExpanded;
     toggle.setAttribute('aria-expanded', String(!wasExpanded));
     label.textContent = wasExpanded ? 'More' : 'Less';

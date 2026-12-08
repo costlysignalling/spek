@@ -101,6 +101,20 @@ for (const toggle of document.querySelectorAll('.bio-toggle[aria-controls^="bio-
   });
 }
 
+// Keep email text and mail links out of the page until a visitor asks to see them.
+for (const button of document.querySelectorAll('button.email-reveal[data-contact]')) {
+  button.addEventListener('click', () => {
+    const email = atob(button.dataset.contact);
+    const link = document.createElement('a');
+    link.className = 'revealed-email';
+    link.href = `mailto:${email}`;
+    link.textContent = email;
+    button.replaceWith(link);
+    link.focus();
+  });
+  button.hidden = false;
+}
+
 const research = document.getElementById('research');
 const researchOverview = document.getElementById('research-overview');
 for (const button of researchOverview.querySelectorAll('.topic-toggle')) {

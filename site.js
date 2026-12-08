@@ -90,6 +90,7 @@ for (const toggle of document.querySelectorAll('.bio-toggle[aria-controls^="bio-
   const shortBio = toggle.parentElement.querySelector('.bio-short');
   const fullBio = document.getElementById(toggle.getAttribute('aria-controls'));
   const label = toggle.firstElementChild;
+  const emailLink = fullBio.querySelector('a[data-contact]');
 
   toggle.hidden = false;
   toggle.addEventListener('click', () => {
@@ -98,22 +99,20 @@ for (const toggle of document.querySelectorAll('.bio-toggle[aria-controls^="bio-
     fullBio.hidden = wasExpanded;
     toggle.setAttribute('aria-expanded', String(!wasExpanded));
     label.textContent = wasExpanded ? 'More' : 'Less';
+    if (emailLink) {
+      const email = wasExpanded ? '' : atob(emailLink.dataset.contact);
+      emailLink.textContent = email;
+      if (email) emailLink.href = `mailto:${email}`;
+      else emailLink.removeAttribute('href');
+    }
   });
 }
 
-// Keep email text and mail links out of the page until a visitor asks to see them.
-for (const button of document.querySelectorAll('button.email-reveal[data-contact]')) {
-  button.addEventListener('click', () => {
-    const email = atob(button.dataset.contact);
-    const link = document.createElement('a');
-    link.className = 'revealed-email';
-    link.href = `mailto:${email}`;
-    link.textContent = email;
-    button.replaceWith(link);
-    link.focus();
-  });
-  button.hidden = false;
-}
+const footerEmail = document.querySelector('#contact button[data-contact]');
+footerEmail.addEventListener('click', () => {
+  window.location.href = `mailto:${atob(footerEmail.dataset.contact)}`;
+});
+footerEmail.hidden = false;
 
 const research = document.getElementById('research');
 const researchOverview = document.getElementById('research-overview');

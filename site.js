@@ -90,7 +90,7 @@ for (const toggle of document.querySelectorAll('.bio-toggle[aria-controls^="bio-
   const shortBio = toggle.parentElement.querySelector('.bio-short');
   const fullBio = document.getElementById(toggle.getAttribute('aria-controls'));
   const label = toggle.firstElementChild;
-  const emailLink = fullBio.querySelector('a[data-contact]');
+  const emailButton = fullBio.querySelector('button[data-contact]');
 
   toggle.hidden = false;
   toggle.addEventListener('click', () => {
@@ -99,20 +99,19 @@ for (const toggle of document.querySelectorAll('.bio-toggle[aria-controls^="bio-
     fullBio.hidden = wasExpanded;
     toggle.setAttribute('aria-expanded', String(!wasExpanded));
     label.textContent = wasExpanded ? 'More' : 'Less';
-    if (emailLink) {
-      const email = wasExpanded ? '' : atob(emailLink.dataset.contact);
-      emailLink.textContent = email;
-      if (email) emailLink.href = `mailto:${email}`;
-      else emailLink.removeAttribute('href');
+    if (emailButton) {
+      emailButton.textContent = wasExpanded ? '' : atob(emailButton.dataset.contact)
+        .replace('@', '@[remove this]');
     }
   });
 }
 
-const footerEmail = document.querySelector('#contact button[data-contact]');
-footerEmail.addEventListener('click', () => {
-  window.location.href = `mailto:${atob(footerEmail.dataset.contact)}`;
-});
-footerEmail.hidden = false;
+for (const button of document.querySelectorAll('button.email-action[data-contact]')) {
+  button.addEventListener('click', () => {
+    window.location.href = `mailto:${atob(button.dataset.contact)}`;
+  });
+  button.hidden = false;
+}
 
 const research = document.getElementById('research');
 const researchOverview = document.getElementById('research-overview');
